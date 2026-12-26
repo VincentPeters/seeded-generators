@@ -1,0 +1,19 @@
+{
+  "name": "seeded-generators",
+  "version": "0.1.0",
+  "description": "Seeded generative art algorithms: noise, palettes, seamless loop motion, print finishing and nine generators. No dependencies.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./src/*": "./src/*"
+  },
+  "files": ["index.js", "index.d.ts", "src"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["generative", "procedural", "noise", "seeded", "art"],
+  "author": "Vincent Peters",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/VincentPeters/seeded-generators.git" },
+  "engines": { "node": ">=18" }
+}
